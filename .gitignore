@@ -1,0 +1,25 @@
+# Entorno virtual
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Variables de entorno (MUY importante)
+.env
+
+# Base de datos local (si no quieres versionarla)
+database.db
+*.db
+
+# Logs
+*.log
+
+# IDEs
+.vscode/
+.idea/
+
+# Sistema
+.DS_Store
